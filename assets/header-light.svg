@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t">
+<title id="t">Oguma Eluanatein Odo. AI/ML, C++20, biomedical systems, Port Harcourt</title>
+<style>
+.name{font:700 60px 'Helvetica Neue',Helvetica,Arial,'Liberation Sans',sans-serif;fill:#111111;letter-spacing:-1px}
+.sub{font:400 21px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;fill:#4A4A4A}
+.side{font:400 17px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;fill:#4A4A4A}
+</style>
+<rect width="1200" height="260" fill="#FAFAFA"/>
+<rect x="72" y="62" width="56" height="4" fill="#9A6A2F"/>
+<text x="70" y="146" class="name">Oguma Eluanatein Odo</text>
+<text x="72" y="194" class="sub">AI/ML  ·  C++20  ·  Biomedical systems  ·  Port Harcourt</text>
+<line x1="72" y1="224" x2="1128" y2="224" stroke="#D9D9D6" stroke-width="1"/>
+<text x="1128" y="70" text-anchor="end" class="side">github.com/eluan216</text>
+</svg>
